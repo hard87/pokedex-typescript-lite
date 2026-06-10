@@ -1,0 +1,58 @@
+[
+  {
+    "id": 6,
+    "nome": "charizard",
+    "tipos": [
+      "fire",
+      "flying"
+    ],
+    "altura": 17,
+    "peso": 905
+  },
+  {
+    "id": 150,
+    "nome": "mewtwo",
+    "tipos": [
+      "psychic"
+    ],
+    "altura": 20,
+    "peso": 1220
+  },
+  {
+    "id": 133,
+    "nome": "eevee",
+    "tipos": [
+      "normal"
+    ],
+    "altura": 3,
+    "peso": 65
+  },
+  {
+    "id": 658,
+    "nome": "greninja",
+    "tipos": [
+      "water",
+      "dark"
+    ],
+    "altura": 15,
+    "peso": 400
+  },
+  {
+    "id": 151,
+    "nome": "mew",
+    "tipos": [
+      "psychic"
+    ],
+    "altura": 4,
+    "peso": 40
+  },
+  {
+    "id": 327,
+    "nome": "spinda",
+    "tipos": [
+      "normal"
+    ],
+    "altura": 11,
+    "peso": 50
+  }
+]
